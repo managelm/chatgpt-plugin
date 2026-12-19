@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "managelm",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Manage Linux and Windows servers from ChatGPT and Codex through ManageLM: run tasks, scans and fleet searches, review and revert changes, and act on cloud VMs, with your own ManageLM permissions.",
   "author": {
     "name": "ManageLM",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "ManageLM",
         "shortDescription": "Manage Linux & Windows servers",
-        "longDescription": "ManageLM lets you run your Linux and Windows servers from ChatGPT in plain language. Ask what is running where, who logged in, who has SSH or sudo access, which certificates expire or which security findings are open, and get the answer from the reports ManageLM already holds, without running anything on the servers.\n\nWhen something needs doing, ManageLM sends the task to the agent on the server: install or update packages, restart services, manage users and SSH keys, edit firewall rules, configure web servers, databases, containers and more. Each task is signed, runs with the skills assigned to that server, and its file changes can be reviewed and reverted. You can also run security audits, inventory, access, certificate and activity scans, and start, stop, reboot or snapshot cloud VMs through your hosting connectors.\n\nYou sign in with your ManageLM account and act with your own permissions: ChatGPT sees only the servers and actions your role allows. Changes ask for your confirmation first. Agents connect outbound only, and each one calls the LLM you configure for it, so with a local model your server data stays on your infrastructure.\n\nRequires a ManageLM account (free for up to 10 agents) and the ManageLM agent on each server. Approving servers and managing users, skills, API keys and webhooks stay in the ManageLM portal.",
+        "longDescription": "ManageLM lets you run your Linux and Windows servers from ChatGPT in plain language. Ask what is running where, who logged in, who has SSH or sudo access, which certificates expire or which security findings are open, and get the answer from the reports ManageLM already holds, without running anything on the servers.\n\nWhen something needs doing, ManageLM sends the task to the agent on the server: install or update packages, restart services, manage users and SSH keys, edit firewall rules, configure web servers, databases, containers and more. Each task is signed, runs with the skills assigned to that server, and its file changes can be reviewed and reverted. You can also run security audits, inventory, access, certificate and activity scans, start, stop, reboot or snapshot cloud VMs through your hosting connectors, and manage scheduled tasks, monitors, backups, certificates and security findings.\n\nYou sign in with your ManageLM account and act with your own permissions: ChatGPT sees only the servers and actions your role allows. Changes ask for your confirmation first. Agents connect outbound only, and each one calls the LLM you configure for it, so with a local model your server data stays on your infrastructure.\n\nRequires a ManageLM account (free for up to 10 agents) and the ManageLM agent on each server. Managing users, skills, groups, sites, API keys and webhooks stays in the ManageLM portal.",
         "developerName": "ManageLM",
         "category": "Developer Tools",
         "capabilities": [
@@ -96,7 +96,7 @@
         "commerce_description": "ManageLM does not sell products or process payments in ChatGPT."
       },
       "publication": {
-        "release_notes": "First release as a ChatGPT plugin: connects to ManageLM over MCP with OAuth sign-in, and replaces the ManageLM GPT."
+        "release_notes": "Manage scheduled tasks, monitors, backups and certificates, act on security findings, and approve, rename or update servers from ChatGPT, with a preview before most changes."
       }
     }
   }

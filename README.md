@@ -30,6 +30,10 @@ Check server status, run tasks and scans, search your fleet and act on cloud VMs
 - **Interactive tasks** — when the agent needs input, ChatGPT asks you and answers the agent
 - **Scans** — security audits, inventory, SSH keys and sudo, certificates, user activity
 - **Fleet search** — inventory, security issues, activity, SSH keys, sudo rules, certificates, monitors, backups, scheduled tasks, credentials, keystore, cloud resources
+- **Scheduled tasks** — create, change, pause, delete or run recurring tasks by asking; ChatGPT gets a preview to show you before saving a change, and a new schedule is read-only unless you ask for one that makes changes
+- **Findings and certificates** — mute or fix an audit finding, fix or re-check an exposure, renew or revoke a certificate; ChatGPT gets a preview to show you before a mute, a fix or a certificate action
+- **Monitors and backups** — create, change, pause, delete or check a monitor; create, change, pause, delete or run a backup; ChatGPT gets a preview to show you before a change or a backup run
+- **Servers** — approve a server waiting to join, rename or tag one, update its agent; ChatGPT gets a preview to show you before each
 - **Hosting actions** — start, stop, reboot or snapshot a VM, with a confirmation every time
 - **Task changes & revert** — view file diffs and undo changes
 
@@ -68,9 +72,9 @@ ChatGPT connects from OpenAI's servers, so the MCP URL must be reachable over HT
 > Which certificates expire this month?
 ```
 
-ChatGPT asks for your confirmation before any tool that changes a server. Approving agents and managing users, skills, groups, API keys and webhooks stay in the portal.
+ChatGPT asks for your confirmation before any tool that changes a server. Managing users, skills, groups, sites, API keys and webhooks stays in the portal.
 
-If you set an **MCP / API Key IP Whitelist** (per user, in Settings > MCP & API), add OpenAI's egress IP ranges to it, or ChatGPT's calls are refused.
+On a portal older than 1.6.15, if you set an **MCP / API Key IP Whitelist** (per user, in Settings > MCP & API), add OpenAI's egress IP ranges to it, or ChatGPT's calls are refused. The list was removed in 1.6.15.
 
 ## Skills
 
