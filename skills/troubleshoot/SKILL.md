@@ -9,7 +9,7 @@ Work through these checks in order and stop when you find the cause.
 
 ## 1. Connection and sign-in
 
-- **Sign-in fails or tools answer "unauthorized"**: the sign-in did not complete, or the access was revoked (for example after the user reset their MCP credentials in Portal > Settings > MCP & API, or an admin revoked MCP access). Have the user open the ManageLM plugin in ChatGPT's Plugins page, disconnect it and connect again.
+- **Sign-in fails or tools answer "unauthorized"**: the sign-in did not complete, or the access was revoked (for example after the user reset their MCP credentials in Portal > Settings > Apps & API, or an admin revoked MCP access). Have the user open the ManageLM plugin in ChatGPT's Plugins page, disconnect it and connect again.
 - **Forbidden from every tool** (portals older than 1.6.15 only; the list was removed in 1.6.15): the user may have an MCP / API Key IP whitelist in Portal > Settings > MCP & API. ChatGPT calls ManageLM from OpenAI's servers, so OpenAI's egress IP ranges must be in that list, or the list emptied.
 - **Self-hosted portal not reachable**: the custom MCP server URL must be the portal's MCP address ending with `/mcp`, served over HTTPS and reachable from the internet, because ChatGPT connects from OpenAI's servers. A portal kept on a private network can publish only its MCP and OAuth endpoints with `PUBLIC_URL` (see the portal documentation) and use `<PUBLIC_URL>/mcp`.
 
